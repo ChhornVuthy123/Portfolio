@@ -1,0 +1,125 @@
+/* ==============================
+   Portfolio - Global Styles
+   style.css
+============================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --purple: #7c6ff7;
+  --purple-dark: #5a4fd6;
+  --purple-deep: #1a1640;
+  --bg: #0d0d1a;
+  --bg-card: #111128;
+  --bg-card2: #14142b;
+  --border: #2a2a50;
+  --text: #eeeeee;
+  --text-muted: #888899;
+  --text-dim: #444466;
+  --green: #4ade80;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ----- Shared Section Styles ----- */
+
+.section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--purple);
+  margin-bottom: 10px;
+}
+
+.section-label::before {
+  content: '';
+  display: block;
+  width: 18px;
+  height: 1px;
+  background-color: var(--purple);
+}
+
+.section-title {
+  font-size: 36px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  margin-bottom: 14px;
+  color: #ffffff;
+}
+
+/* ----- Buttons ----- */
+
+.btn-main {
+  background-color: var(--purple);
+  color: #fff;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  transition: background-color 0.2s;
+  cursor: pointer;
+}
+
+.btn-main:hover {
+  background-color: var(--purple-dark);
+  color: #fff;
+}
+
+.btn-outline-main {
+  background-color: transparent;
+  color: var(--text);
+  border: 1px solid var(--border);
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: border-color 0.2s, color 0.2s;
+  cursor: pointer;
+}
+
+.btn-outline-main:hover {
+  border-color: var(--purple);
+  color: var(--purple);
+}
+
+/* ----- Fade-in animation ----- */
+
+.fade-up {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.55s ease, transform 0.55s ease;
+}
+
+.fade-up.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ----- Responsive ----- */
+
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 28px;
+  }
+}
