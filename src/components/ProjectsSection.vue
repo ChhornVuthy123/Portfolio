@@ -90,6 +90,10 @@
 </template>
 
 <script>
+import recycleLogo from "@/assets/img/ry.png";
+import quickRentLogo from "@/assets/img/qr.png";
+import pteasLogo from "@/assets/img/py.png";
+import shoesLogo from "@/assets/img/shoes.png";
 import { Autoplay } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/vue";
 
@@ -111,7 +115,7 @@ export default {
 
       projects: [
         {
-          logo: "/src/assets/img/ry.png",
+          logo: recycleLogo,
           accentColor: "#28a745",
           tags: ["HTML", "CSS", "Bootstrap"],
           title: "Recycle",
@@ -121,7 +125,7 @@ export default {
         },
 
         {
-          logo: "/src/assets/img/qr.png",
+          logo: quickRentLogo,
           accentColor: "#7c6ff7",
           tags: ["Vue.js", "Pinia", "Bootstrap"],
           title: "Quick Rent",
@@ -131,7 +135,7 @@ export default {
         },
 
         {
-          logo: "/src/assets/img/py.png",
+          logo: pteasLogo,
           accentColor: "#0d6efd",
           tags: ["Node.js", "Express.js", "Vue.js", "MySQL"],
           title: "Pteas-Yerng",
@@ -141,7 +145,7 @@ export default {
         },
 
         {
-          logo: "/src/assets/img/shoes.png",
+          logo: shoesLogo,
           accentColor: "#7c6ff7",
           tags: ["HTML", "CSS", "Bootstrap"],
           title: "Shoes Shop",
