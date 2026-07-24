@@ -58,8 +58,7 @@ export default {
         "Full-Stack Developer",
         "Frontend Developer",
         "Backend Developer",
-        "UI/UX Designer",
-        "Database Developer",
+        "Web Developer",
         "Software Engineer",
       ],
 
@@ -68,12 +67,13 @@ export default {
       charIndex: 0,
       isDeleting: false,
 
-      bio: "I build fast, clean, and user-friendly web applications — from pixel-perfect front-ends to solid back-end systems. Passionate about great UX and writing code that lasts.",
+      bio: "I enjoy turning ideas into responsive and user-friendly web applications. I love learning new technologies, improving my coding skills, and building projects that solve real-world problems.",
 
       stats: [
-        { number: "1+", label: "Years Project Experience" },
+        // { number: "1+", label: "Years Project Experience" },
         { number: "6+", label: "Projects Built" },
         { number: "10+", label: "Technologies" },
+        { number: "100%", label: "Passion for Learning" },
       ],
     };
   },

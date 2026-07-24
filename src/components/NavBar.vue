@@ -33,7 +33,7 @@
             <a class="nav-link" href="#experience">Experience</a>
           </li>
           <li class="nav-item ms-2 mt-2 mt-lg-0">
-            <a class="btn btn-main" href="#contact">Hire me</a>
+            <a class="btn btn-main" href="#contact">Contact</a>
           </li>
         </ul>
       </div>

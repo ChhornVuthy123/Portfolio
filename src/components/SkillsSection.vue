@@ -45,7 +45,7 @@ export default {
         {
           name: "HTML5",
           level: "Advanced",
-          pct: 95,
+          pct: 82,
           icon: "devicon-html5-plain",
           iconBg: "#fff3e0",
           animated: false,
@@ -54,7 +54,7 @@ export default {
         {
           name: "CSS3",
           level: "Advanced",
-          pct: 90,
+          pct: 82,
           icon: "devicon-css3-plain",
           iconBg: "#e3f2fd",
           animated: false,
@@ -63,7 +63,7 @@ export default {
         {
           name: "JavaScript",
           level: "Advanced",
-          pct: 75,
+          pct: 65,
           icon: "devicon-javascript-plain",
           iconBg: "#fffde7",
           animated: false,
@@ -72,7 +72,7 @@ export default {
         {
           name: "Vue.js",
           level: "Intermediate",
-          pct: 70,
+          pct: 60,
           icon: "devicon-vuejs-plain",
           iconBg: "#e8f5e9",
           animated: false,
@@ -81,7 +81,7 @@ export default {
         {
           name: "React.js",
           level: "Intermediate",
-          pct: 70,
+          pct: 60,
           icon: "devicon-react-original",
           iconBg: "#e3f2fd",
           animated: false,
@@ -90,7 +90,7 @@ export default {
         {
           name: "Bootstrap",
           level: "Advanced",
-          pct: 75,
+          pct: 70,
           icon: "devicon-bootstrap-plain",
           iconBg: "#f3e5f5",
           animated: false,
@@ -108,7 +108,7 @@ export default {
         {
           name: "Express.js",
           level: "Intermediate",
-          pct: 70,
+          pct: 65,
           icon: "devicon-express-original",
           iconBg: "#eeeeee",
           animated: false,
@@ -117,7 +117,7 @@ export default {
         {
           name: "MySQL",
           level: "Intermediate",
-          pct: 75,
+          pct: 70,
           icon: "devicon-mysql-plain",
           iconBg: "#e3f2fd",
           animated: false,
@@ -126,7 +126,7 @@ export default {
         {
           name: "SQL Server",
           level: "Intermediate",
-          pct: 70,
+          pct: 60,
           icon: "devicon-sqldeveloper-plain",
           iconBg: "#e3f2fd",
           animated: false,
@@ -135,7 +135,7 @@ export default {
         {
           name: "Git & GitHub",
           level: "Intermediate",
-          pct: 80,
+          pct: 70,
           icon: "devicon-github-original",
           iconBg: "#f5f5f5",
           animated: false,

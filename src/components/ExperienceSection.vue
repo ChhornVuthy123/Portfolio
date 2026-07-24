@@ -66,7 +66,7 @@ export default {
 
         {
           role: "Backend Developer",
-          company: "Personal API Projects",
+          company: "Pteas Yerng - Rental Management System",
           date: "2025 - 2026",
           points: [
             "Designed and developed REST APIs using Node.js and Express.js.",
