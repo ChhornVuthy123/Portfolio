@@ -1,34 +1,85 @@
 <template>
   <section id="contact">
     <div class="container">
-      <div class="contact-box fade-up" ref="box">
-        <div class="contact-glow"></div>
+      <div class="text-center mb-5">
+        <span class="section-label">CONTACT</span>
+        <h2 class="section-title">Contact Me</h2>
 
-        <span class="section-label d-flex justify-content-center"
-          >Let's talk</span
+        <p class="section-subtitle">
+          Have a project in mind or just want to say hello? I'd love to hear
+          from you.
+        </p>
+      </div>
+
+      <div class="contact-wrapper" ref="box">
+        <!-- Left -->
+        <div class="contact-info">
+          <h3>Let's Connect</h3>
+
+          <p>
+            I'm currently looking for internship and junior developer
+            opportunities. Feel free to contact me anytime.
+          </p>
+
+          <div class="info-item">
+            <i class="bi bi-geo-alt"></i>
+            <div>
+              <h5>Location</h5>
+              <span>Phnom Penh, Cambodia</span>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <i class="bi bi-envelope"></i>
+            <div>
+              <h5>Email</h5>
+              <span>vuthychhorn094@email.com</span>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <i class="bi bi-telephone"></i>
+            <div>
+              <h5>Phone</h5>
+              <span>+855 88 70 54 507</span>
+            </div>
+          </div>
+
+          <div class="social-links">
+            <a
+              v-for="item in links"
+              :key="item.label"
+              :href="item.url"
+              target="_blank"
+            >
+              <i :class="item.icon"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right -->
+        <form
+          class="contact-form"
+          action="https://formsubmit.co/vuthychhorn094@gmail.com"
+          method="POST"
         >
-        <h2>
-          Ready to build <br />
-          something great?
-        </h2>
-        <p>{{ subtext }}</p>
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="hidden" name="_subject" value="New Portfolio Contact" />
+          <input type="hidden" name="_template" value="table" />
 
-        <!-- Social links -->
-        <a
-          v-for="link in links"
-          :key="link.label"
-          :href="link.url"
-          target="_blank"
-          class="contact-icon-btn"
-        >
-          <i :class="link.icon"></i>
-          <span>{{ link.label }}</span>
-        </a>
+          <input type="text" name="name" placeholder="Your full Name" required />
 
-        <!-- Email -->
-        <a :href="'mailto:' + email" class="contact-email">
-          {{ email }}
-        </a>
+          <input type="email" name="email" placeholder="Your Email Address" required />
+
+          <textarea
+            name="message"
+            rows="7"
+            placeholder="Tell me about your project or opportunity..."
+            required
+          ></textarea>
+
+          <button type="submit">Send Message</button>
+        </form>
       </div>
     </div>
   </section>
@@ -59,9 +110,9 @@ export default {
           url: "https://t.me/Chhorn_Vuthy",
         },
         {
-          icon: "bi bi-envelope-fill",
-          label: "Email",
-          url: "mailto:vuthychhorn094@email.com",
+          icon: "bi bi-facebook",
+          label: "Facebook",
+          url: "https://www.facebook.com/share/1JiCxPGN1M/?mibextid=wwXIfr",
         },
       ],
     };
@@ -91,34 +142,6 @@ export default {
   background-color: #0d0d1a;
 }
 
-.contact-box {
-  background-color: #111128;
-  border: 1px solid #2a2a50;
-  border-radius: 16px;
-  padding: 60px 40px;
-  text-align: center;
-  max-width: 700px;
-  margin: 0 auto;
-  position: relative;
-  overflow: hidden;
-}
-
-.contact-glow {
-  position: absolute;
-  top: -80px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 350px;
-  height: 350px;
-  border-radius: 50%;
-  background: radial-gradient(
-    circle,
-    rgba(124, 111, 247, 0.1) 0%,
-    transparent 70%
-  );
-  pointer-events: none;
-}
-
 h2 {
   font-size: 38px;
   font-weight: 700;
@@ -134,57 +157,126 @@ p {
   position: relative;
 }
 
-.contact-icons {
+.contact-wrapper {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 60px;
+  align-items: start;
+
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease;
+}
+
+.contact-wrapper.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.contact-info h3 {
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.contact-info p {
+  color: #9ea0b5;
+  margin-bottom: 35px;
+  line-height: 1.8;
+}
+
+.info-item {
+  display: flex;
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+.info-item i {
+  width: 55px;
+  height: 55px;
   display: flex;
   justify-content: center;
-  gap: 14px;
-  flex-wrap: wrap;
-  margin-bottom: 30px;
-  position: relative;
-}
-
-.contact-icon-btn {
-  display: flex;
   align-items: center;
-  gap: 10px;
-  padding: 12px 20px;
-  border-radius: 12px;
   border: 1px solid #2a2a50;
-  background: rgba(255,255,255,.03);
-  color: #d4d4e8;
-  text-decoration: none;
-  transition: .35s;
-}
-.contact-icon-btn i{
-  font-size:20px;
-}
-
-.contact-icon-btn:hover{
-  transform: translateY(-5px);
-  border-color:#7c6ff7;
-  color:#7c6ff7;
-  box-shadow:0 12px 30px rgba(124,111,247,.25);
-}
-
-.contact-email {
-  font-size: 22px;
-  font-weight: 600;
+  border-radius: 12px;
   color: #7c6ff7;
-  position: relative;
-  transition: color 0.2s;
-  text-decoration: none;
+  font-size: 22px;
 }
 
-.contact-email:hover {
-  color: #a89ff8;
+.info-item h5 {
+  color: white;
+  margin-bottom: 4px;
 }
 
-@media (max-width: 768px) {
-  .contact-box {
-    padding: 40px 20px;
-  }
-  h2 {
-    font-size: 28px;
+.info-item span {
+  color: #999;
+}
+
+.social-links {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.social-links a {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid #2a2a50;
+  color: white;
+  transition: 0.3s;
+}
+
+.social-links a:hover {
+  background: #7c6ff7;
+  border-color: #7c6ff7;
+  transform: translateY(-5px);
+}
+
+.contact-form {
+  background: #111128;
+  padding: 35px;
+  border-radius: 18px;
+  border: 1px solid #2a2a50;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  background: #0d0d1a;
+  border: 1px solid #2a2a50;
+  color: white;
+  padding: 16px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #7c6ff7;
+}
+
+.contact-form button {
+  background: #7c6ff7;
+  color: white;
+  border: none;
+  padding: 15px 35px;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background: #6958f3;
+  transform: translateY(-3px);
+}
+
+@media (max-width: 992px) {
+  .contact-wrapper {
+    grid-template-columns: 1fr;
   }
 }
 </style>
