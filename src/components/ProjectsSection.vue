@@ -2,7 +2,7 @@
   <section id="projects">
     <div class="container">
       <div class="fade-up mb-5" ref="header">
-        <span class="section-label">Portfolio</span>
+        <span class="section-label">Projects</span>
         <h2 class="section-title">Featured Projects</h2>
       </div>
 

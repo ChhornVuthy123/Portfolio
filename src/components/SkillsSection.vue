@@ -115,6 +115,15 @@ export default {
         },
 
         {
+          name: "Django",
+          level: "Intermediate",
+          pct: 50,
+          icon: "devicon-django-plain",
+          iconBg: "#e8f5e9",
+          animated: false,
+        },
+
+        {
           name: "MySQL",
           level: "Intermediate",
           pct: 70,
@@ -138,6 +147,33 @@ export default {
           pct: 70,
           icon: "devicon-github-original",
           iconBg: "#f5f5f5",
+          animated: false,
+        },
+
+        {
+          name: "Linux",
+          level: "Intermediate",
+          pct: 60,
+          icon: "devicon-linux-plain",
+          iconBg: "#f5f5f5",
+          animated: false,
+        },
+
+        {
+          name: "Docker",
+          level: "Basic",
+          pct: 40,
+          icon: "devicon-docker-plain",
+          iconBg: "#e3f2fd",
+          animated: false,
+        },
+
+        {
+          name: "CI/CD",
+          level: "Basic",
+          pct: 40,
+          icon: "bi bi-arrow-repeat",
+          iconBg: "#ede7f6",
           animated: false,
         },
 
@@ -222,7 +258,7 @@ export default {
 }
 
 .skill-icon i {
-   font-size: 32px;
+  font-size: 32px;
   color: #7c6ff7;
 }
 
