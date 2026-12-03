@@ -185,6 +185,15 @@ export default {
           iconBg: "#ede7f6",
           animated: false,
         },
+
+        {
+          name: "Cyber Security",
+          level: "Basic",
+          pct: 40,
+          icon: "bi bi-shield-fill-check",
+          iconBg: "#ede7f6",
+          animated: false,
+        },
       ],
     };
   },
