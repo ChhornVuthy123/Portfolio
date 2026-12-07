@@ -115,6 +115,15 @@ export default {
         },
 
         {
+          name: "PHP",
+          level: "basic",
+          pct: 40,
+          icon: "devicon-php-plain",
+          iconBg: "#e8f5e9",
+          animated: false,
+        },
+
+        {
           name: "Django",
           level: "Intermediate",
           pct: 50,
